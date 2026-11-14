@@ -24,7 +24,8 @@ This journal keeps track of the programming problems I have worked on, in chrono
 17. power_of_four [modulo %, bitwise AND &] — Nov 13, 2026
 18. valid_perfect_square [binary search] — Nov 13, 2026
 19. convert_a_number_to_hexadecimal [bitwise AND &, while loop] — Nov 14, 2026
-20. 
+20. fizz_buzz [if statements, modulo %, list method - append] — Nov 15, 2026
+21. add_strings [modulo %, for loop, range, string method - object method reversed, zip, concatenation, join] — Nov 15, 2026
 
 
 ## Notes
