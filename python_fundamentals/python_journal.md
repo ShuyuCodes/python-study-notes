@@ -1,4 +1,7 @@
 
 1. 1768 [zip method, list methods - append and extend, string method - join] 12 Nov, 2026
 2. 389 [dictionary, Counter, collections, get method] 13 Nov, 2026
-3. 
+
+3. 28 [for loop, range, string slicing] 18 Nov, 2026
+4. 242 [collections module, Counter method]
+5. 459
