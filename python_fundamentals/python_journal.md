@@ -3,5 +3,6 @@
 2. 389 [dictionary, Counter, collections, get method] 13 Nov, 2026
 
 3. 28 [for loop, range, string slicing] 18 Nov, 2026
-4. 242 [collections module, Counter method]
-5. 459
+4. 242 [collections module, Counter method] 18 Nov, 2026
+
+5. 459 [for loop, range, modulo %, floor division //, length method, string concatenation] 20 Nov, 2026
