@@ -1,4 +1,4 @@
-
+basic implementation
 1. 1768 [zip method, list methods - append and extend, string method - join] 12 Nov, 2026
 2. 389 [dictionary, Counter, collections, get method] 13 Nov, 2026
 
@@ -7,3 +7,10 @@
 
 5. 459 [for loop, range, modulo %, floor division //, length method, string concatenation] 20 Nov, 2026
 6. 283 [for loop, two pointers, in-place] 20 Nov, 2026
+7. 66 [for loop, enumerate, str method, list method] 20 Nov, 2026
+8. 1822 [if statement, for loop] 20 Nov, 2026
+9. 1502 [.sort() , sorted()] 20 Nov, 2026
+10. 896 [boolean flag, or expression, reversed(), .reverse(), slicing] 20 Nov, 2026
+
+built-in functions
+11. 58 [.split(), index] 20 Nov, 2026
