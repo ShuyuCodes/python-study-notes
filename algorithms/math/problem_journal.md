@@ -28,6 +28,8 @@ This journal keeps track of the programming problems I have worked on, in chrono
 21. add_strings [modulo %, for loop, range, string method - object method reversed, zip, concatenation, join] — Nov 15, 2026
 22. arranging_coins [while loop] — Nov 15, 2026
 
+23. construct_the_rectangle[modulo %, floor division //, range] — Nov 20, 2026
+
 
 
 ## Notes

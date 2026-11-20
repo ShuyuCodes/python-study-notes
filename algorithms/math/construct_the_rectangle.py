@@ -37,3 +37,12 @@ Constraints:
 
 class Solution:
     def constructRectangle(self, area: int) -> list[int]:
+        import math
+        l = int(math.sqrt(area)//1)
+        for i in range(l, 0, -1):
+            if area % i == 0:
+                w = area // i
+                if i > w:
+                    return [i, w]
+                else:
+                    return [w, i]
