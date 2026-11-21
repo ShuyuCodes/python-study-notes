@@ -14,3 +14,7 @@ basic implementation
 
 built-in functions
 11. 58 [.split(), index] 20 Nov, 2026
+12. 709 [.isUpper(), concatenation] 21 Nov, 2026
+
+simulation
+13. 682
