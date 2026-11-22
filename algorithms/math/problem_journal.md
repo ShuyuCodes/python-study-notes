@@ -30,6 +30,8 @@ This journal keeps track of the programming problems I have worked on, in chrono
 
 23. construct_the_rectangle[modulo %, floor division //, range] — Nov 20, 2026
 
+24. base_seven [boolean flag, remainder %, quotient, modulo //, slicing reverse, abs(), .join()] — Nov 21, 2026
+
 
 
 ## Notes
