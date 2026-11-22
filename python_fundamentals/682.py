@@ -66,3 +66,29 @@ For operations "C" and "D", there will always be at least one previous score on 
 
 
 """
+
+
+class Solution:
+    def calPoints(self, operations: list[str]) -> int:
+        if operations is []:
+            return 0
+        result = []
+        for o in operations:
+            if o == "C" or o == "D" or o == "+":
+                if o == "C":
+                    result.pop(-1)
+                elif o == "D":
+                    result.append(result[- 1]*2)
+                elif o == "+":
+                    result.append(result[- 1] + result[- 2])
+            else:
+                result.append(int(o))
+
+        return sum(result)
+
+
+
+# ops = ["1","C"]
+ops = ["5","-2","4","C","D","9","+","+"]
+print(Solution().calPoints(ops))
+

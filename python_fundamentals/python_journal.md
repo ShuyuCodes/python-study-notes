@@ -17,4 +17,4 @@ built-in functions
 12. 709 [.isUpper(), concatenation] 21 Nov, 2026
 
 simulation
-13. 682
+13. 682 [Stack, pop, append, sum of list] 22 Nov, 2026
