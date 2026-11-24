@@ -33,6 +33,7 @@ This journal keeps track of the programming problems I have worked on, in chrono
 24. base_seven [boolean flag, remainder %, quotient, modulo //, slicing reverse, abs(), .join()] — Nov 21, 2026
 
 25. perfect_number [modulo %, square root optimization, integer division, edge case] — Nov 23, 2026
+26. fibonacci_number [recursion, dictionary, memoization, two variables, iteration, tuple assignment] — Nov 24, 2026
 
 
 
