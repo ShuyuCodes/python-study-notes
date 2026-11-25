@@ -34,6 +34,8 @@ This journal keeps track of the programming problems I have worked on, in chrono
 
 25. perfect_number [modulo %, square root optimization, integer division, edge case] — Nov 23, 2026
 26. fibonacci_number [recursion, dictionary, memoization, two variables, iteration, tuple assignment] — Nov 24, 2026
+27. range_addition_II [min method - min(a, b)] — Nov 25, 2026
+28. 
 
 
 

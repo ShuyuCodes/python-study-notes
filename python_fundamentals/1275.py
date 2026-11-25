@@ -79,4 +79,3 @@ class Solution:
             return 'Draw'
 
         return "Pending"
-

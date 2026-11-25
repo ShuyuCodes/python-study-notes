@@ -20,3 +20,4 @@ simulation
 13. 682 [Stack, pop, append, sum of list] 22 Nov, 2026
 14. 657 [dictionary method .get(), collections module] 23 Nov, 2026
 15. 1275 [tuple unpacking, nested list, list comprehension, conditional expression] 24 Nov, 2026
+16. 1041 [direction modeling, modulo %, state checking] Nov 25, 2026
