@@ -37,6 +37,8 @@ This journal keeps track of the programming problems I have worked on, in chrono
 27. range_addition_II [min method - min(a, b)] — Nov 25, 2026
 28. maximum_product_of_three_numbers [.sort() method, conditional expression] — Nov 26, 2026
 
+29. self_dividing_number [while loop, break, flag] — Nov 29, 2026
+
 
 
 ## Notes
