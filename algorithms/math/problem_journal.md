@@ -40,7 +40,8 @@ This journal keeps track of the programming problems I have worked on, in chrono
 29. self_dividing_number [while loop, break, flag] — Nov 29, 2026
 30. prime_number_of_set_bits_in_binary_representation [prime number, square root, binary method, count method,flag] — Nov 29, 2026
 31. similar_RGB_color [int(string, 16), format(integer, '02x'), round(), hexadecimal conversion, int(), string slicing] — Nov 29, 2026
-32. 
+
+32. spiral_matrix [while loop, if statement, variable update] — Dec 1, 2026
 
 
 ## Notes
