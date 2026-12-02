@@ -42,6 +42,7 @@ This journal keeps track of the programming problems I have worked on, in chrono
 31. similar_RGB_color [int(string, 16), format(integer, '02x'), round(), hexadecimal conversion, int(), string slicing] — Nov 29, 2026
 
 32. spiral_matrix [while loop, if statement, variable update] — Dec 1, 2026
+33. largest_triangle_area [nested for loop, max & abs method, variable update] — Dec 2, 2026
 
 
 ## Notes
