@@ -60,3 +60,37 @@ class Solution:
                 if m in rows or n in cols:
                     matrix[m][n] = 0
 
+
+# Solution 2
+
+class Solution:
+    def setZeroes(self, matrix: list[list[int]]) -> None:
+        m = len(matrix)
+        n = len(matrix[0])
+
+        # Check whether first row and first column contain any zero
+        first_row_flag = any(matrix[0][j] == 0 for j in range(n))
+        first_column_flag = any(matrix[i][0] == 0 for i in range(m))
+
+        # Mark zero on first row and column
+        for i in range(1, m):
+            for j in range(1, n):
+                if matrix[i][j] == 0:
+                    matrix[i][0] = 0
+                    matrix[0][j] = 0
+
+        # Set columns and rows to zeroes
+        # Hint: If matrix[i][0] == 0 OR matrix[0][j] == 0,
+        # set matrix[i][j] to 0.
+        for i in range(1, m):
+            for j in range(1, n):
+                if matrix[0][j] == 0 or matrix[i][0] == 0:
+                    matrix[i][j] = 0
+
+        # Set first row and column to zeroes if there is any zero and flag is True
+        if first_row_flag:
+            for j in range(n):
+                matrix[0][j] = 0
+        if first_column_flag:
+            for i in range(m):
+                matrix[i][0] = 0
