@@ -23,5 +23,9 @@ simulation
 16. 1041 [direction modeling, modulo %, state checking] Nov 25, 2026
 17. 1672 [generator expression, list comprehension, max() method, sum() method] Nov 26, 2026
 
-18. 1572 [for loop, increment，set method - add; built-in method - any] Nov 29, 2026
+18. 1572 [for loop, increment] Nov 29, 2026
+
+19. 73 [set method - add; built-in method - any,] Dec 4, 2026
+
+20. 836 [logical and operator, modulo %, floor division //] Dec 6, 2026
 

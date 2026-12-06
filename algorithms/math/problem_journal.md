@@ -44,6 +44,8 @@ This journal keeps track of the programming problems I have worked on, in chrono
 32. spiral_matrix [while loop, if statement, variable update] — Dec 1, 2026
 33. largest_triangle_area [nested for loop, max & abs method, variable update] — Dec 2, 2026
 
+34. rectangle_overlap [if statement] — Dec 6, 2026
+
 
 ## Notes
 
