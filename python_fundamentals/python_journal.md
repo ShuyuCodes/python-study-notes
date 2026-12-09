@@ -28,4 +28,10 @@ simulation
 19. 73 [set method - add; built-in method - any,] Dec 4, 2026
 
 20. 836 [logical and operator, modulo %, floor division //] Dec 6, 2026
+21. 860 [if statement] Dec 9, 2026
+22. 1491 [built-in method - sum, len, max, min] Dec 9, 2026
+23. 
+
+
+
 
