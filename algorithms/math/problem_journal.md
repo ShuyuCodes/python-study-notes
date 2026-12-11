@@ -47,6 +47,7 @@ This journal keeps track of the programming problems I have worked on, in chrono
 34. rectangle_overlap [if statement] — Dec 6, 2026
 
 35. projection_area_of_3D_shapes [max method] — Dec 9, 2026
+36. surface_area_of_3D_shapes [if statements] — Dec 11, 2026
 
 
 ## Notes

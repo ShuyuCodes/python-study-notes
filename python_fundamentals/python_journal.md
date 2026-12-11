@@ -30,7 +30,8 @@ simulation
 20. 836 [logical and operator, modulo %, floor division //] Dec 6, 2026
 21. 860 [if statement] Dec 9, 2026
 22. 1491 [built-in method - sum, len, max, min] Dec 9, 2026
-23. 
+
+23. 976 [for loop, continue] Dec 11, 2026
 
 
 
