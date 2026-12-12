@@ -32,6 +32,8 @@ simulation
 22. 1491 [built-in method - sum, len, max, min] Dec 9, 2026
 
 23. 976 [for loop, continue] Dec 11, 2026
+24. 1232 [for loop] Dec 12, 2026
+25. 67 [modulo %, floor division //, while loop, conditional expression, list:string method - reverse, string method - join]  Dec 12, 2026
 
 
 
