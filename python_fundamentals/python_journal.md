@@ -33,7 +33,9 @@ simulation
 
 23. 976 [for loop, continue] Dec 11, 2026
 24. 1232 [for loop] Dec 12, 2026
-25. 67 [modulo %, floor division //, while loop, conditional expression, list:string method - reverse, string method - join]  Dec 12, 2026
+25. 67 [modulo %, floor division //, while loop, conditional expression, list:string method - reverse, string method - join] Dec 12, 2026
+26. 42 [conditional expression, for loop] Dec 13, 2026
+27. 50 [conditional expression, flag, while loop] Dec 13, 2026
 
 
 
